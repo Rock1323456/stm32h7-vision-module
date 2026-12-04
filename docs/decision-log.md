@@ -1,20 +1,4 @@
 # Decision Log: Vision Module 
-
-## Template
-
-```
-### D-000: Short title
-- Date:
-- Status:
-- Decision:
-- Alternatives rejected:
-- Reasoning:
-- Source: (datasheet name, page/table, app note)
-- Revisit if:
-```
-
----
-
 ### D-001: USE STM32H723ZGT6
 - Status: Decided
 - Decision: H723, LQFP144, bought from LCSC (Digi-Key had no stock).
